@@ -19,7 +19,7 @@ Data used in preparation of this article were obtained from the Alzheimer’s Di
 
 ## How to cite
 
-Shen Z, Zhang H, for the Alzheimer’s Disease Neuroimaging Initiative. Astrocytic and microglial fluid markers at two steps of the Alzheimer’s disease cascade: a cohort study. Preprint, 2026. https://github.com/YOUR-USERNAME/glial-markers-AD-cascade
+Shen Z, Zhang H, for the Alzheimer’s Disease Neuroimaging Initiative. Astrocytic and microglial fluid markers at two steps of the Alzheimer’s disease cascade: a cohort study. Preprint, 2026. https://github.com/TPMikeShen/glial-markers-AD-cascade
 
 ## Licence
 
